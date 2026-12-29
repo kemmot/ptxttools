@@ -13,6 +13,7 @@ Command can be one of the following:
 
 * [Align](#align-command)
 * [CountLines](#count-lines-command)
+* [Help](#help-command)
 * [PrefixLines](#prefix-lines-command)
 * [Tabulate](#tabulate-command)
 * [Version](#version-command)
@@ -51,6 +52,12 @@ python3 ptxttools countlines
 ```
 
 No command options are supported.
+
+--------------------------------------------------------------------------------
+
+## Help Command
+Run `python3 ptxttools help` to list all commands, their arguments and the common file options.
+The aliases `-h` and `--help` show the same information. Help does not read standard input.
 
 --------------------------------------------------------------------------------
 
@@ -98,7 +105,8 @@ No command options are supported.
 --------------------------------------------------------------------------------
 
 ## Common Options
-No common options are currently supported.
+* `-i <path>` or `--input <path>` reads a file instead of standard input.
+* `-o <path>` or `--output <path>` writes to a file instead of standard output.
 
 --------------------------------------------------------------------------------
 

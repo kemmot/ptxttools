@@ -13,6 +13,7 @@ import logginghelper
 import aligncommand
 import countlinescommand
 import formattimesheetcommand
+import helpcommand
 import htmltomarkdowncommand
 import prefixlinescommand
 import sortcommand
@@ -54,6 +55,7 @@ def create_command(args):
         command_factory.register(sortcommand.SortCommandParser())
         command_factory.register(tabulatecommand.TabulateCommandParser())
         command_factory.register(versioncommand.VersionCommandParser())
+        command_factory.register(helpcommand.HelpCommandParser())
         command = command_factory.get_command(args)
         return command
     except Exception as e:
